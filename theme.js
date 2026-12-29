@@ -1,14 +1,4 @@
 const site = document.getElementById("jiaxin-indigo");
-// Preserve bookmarks made before the portfolio moved to its own page.
-if (site.classList.contains("landing")) {
-  function redirectBookmark() {
-    if (/^#jiaxin-(projects|articles|timeline|stack)$/.test(location.hash)) {
-      location.replace("projects.html" + location.hash);
-    }
-  }
-  window.addEventListener("hashchange", redirectBookmark);
-  redirectBookmark();
-}
 const toggle = site.querySelector(".mode");
 const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
 const storageKey = "jiaxin-home-theme";
