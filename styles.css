@@ -1,8 +1,8 @@
-body {margin:0}
+body {margin:0;background:#c2d4e3}
 #jiaxin-indigo {
-  --page:#f6f9fc; --surface:#edf4fa; --ink:#192d43; --muted:#52657b;
-  --accent:#5758ae; --line:#d2dfeb; --soft:#eaf1f9; --blue:#286998;
-  --halo:#79b6de44; --header:#eef4fa; --sky:#d9ecf9; --haze:#e5ecf7;
+  --page:#c2d4e3; --surface:#bdcce2; --ink:#202e49; --muted:#3c506b;
+  --accent:#534781; --line:#97acc7; --soft:#b9c1df; --blue:#305579;
+  --halo:#6d8db84a; --header:#bacce0; --sky:#a4bed4; --haze:#b7b9da;
   background:radial-gradient(ellipse 80% 540px at 12% 0,var(--sky),transparent),
              radial-gradient(ellipse 65% 470px at 98% 4%,var(--haze),transparent),var(--page);
   color:var(--ink); text-align:left; container-type:inline-size;
@@ -10,9 +10,9 @@ body {margin:0}
   color-scheme:light;
 }
 #jiaxin-indigo[data-dark] {
-  --page:#101b29; --surface:#1c2b3b; --ink:#f0efff; --muted:#b9bedb;
-  --accent:#bdc2ff; --line:#373d5b; --soft:#243a52; --blue:#a2b9ff;
-  --halo:#5678f256; --header:#20243e; --sky:#203d59; --haze:#252f46;
+  --page:#182637; --surface:#25354d; --ink:#edf1fa; --muted:#c2cbe2;
+  --accent:#cec1f2; --line:#475776; --soft:#363d5e; --blue:#b3d0ed;
+  --halo:#7b91cf46; --header:#23334a; --sky:#2a4058; --haze:#343453;
   color-scheme:dark;
 }
 #jiaxin-indigo * {box-sizing:border-box}
@@ -137,7 +137,7 @@ body {margin:0}
 #jiaxin-indigo .body section {border:0;padding-block:36px}
 #jiaxin-indigo .section-head {margin-bottom:16px}
 #jiaxin-indigo .project-list {gap:20px;align-items:start}
-#jiaxin-indigo :is(.article,.project,.stack article,.social a) {background:transparent;border:1px solid var(--line);box-shadow:none}
+#jiaxin-indigo :is(.article,.project,.stack article,.social a) {background:color-mix(in srgb,var(--surface) 62%,transparent);border:1px solid var(--line);box-shadow:none}
 @media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
   #jiaxin-indigo :is(.article,.social a) {transition:transform .22s}
   #jiaxin-indigo :is(.article,.social a):hover {transform:translateY(-4px)}
@@ -203,7 +203,7 @@ body {margin:0}
 #jiaxin-indigo .project-list .project:has(.cover) {display:flex;align-items:stretch;flex-direction:column}
 #jiaxin-indigo .project-list .project:has(.cover) .copy {flex:1;align-content:space-between;gap:12px 6px;padding:20px}
 #jiaxin-indigo .project-list .project:has(.cover) li {padding-inline:7px;font-size:12px}
-#jiaxin-indigo .timeline {margin:0;padding:24px 20px 24px 42px;border:1px solid var(--line);border-radius:20px}
+#jiaxin-indigo .timeline {margin:0;padding:24px 20px 24px 42px;border:1px solid var(--line);border-radius:20px;background:color-mix(in srgb,var(--surface) 62%,transparent)}
 #jiaxin-indigo .section-head .jump {border:1px solid var(--line);padding-inline:13px;border-radius:12px}
 #jiaxin-indigo footer {color:var(--ink)}
 #jiaxin-indigo .hero {padding-block:56px 50px}
@@ -211,14 +211,14 @@ body {margin:0}
 #jiaxin-indigo .social {gap:10px}
 #jiaxin-indigo .social a {border-radius:12px;font-size:14px;gap:7px}
 #jiaxin-indigo .social a[aria-disabled] {color:var(--muted);cursor:default;transform:none;background:var(--soft)}
-#jiaxin-indigo .social .blog {background:linear-gradient(115deg,#276797,#5758ae);color:white;border:0;padding-inline:19px}
+#jiaxin-indigo .social .blog {background:linear-gradient(115deg,#3b6085,#62548e);color:white;border:0;padding-inline:19px}
 #jiaxin-indigo .project-list {grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 #jiaxin-indigo .project {border-radius:20px}
 #jiaxin-indigo .project .copy {display:flex;flex-wrap:wrap;align-items:center;gap:11px;padding:clamp(16px,2.5cqw,26px)}
 #jiaxin-indigo .project h3 {width:100%;font-size:clamp(18px,2.2cqw,22px)}
 #jiaxin-indigo .project p {width:100%;font-size:15px;line-height:1.85;margin:0 0 6px;min-height:0}
 #jiaxin-indigo .project .tags {gap:8px;margin:0}
-#jiaxin-indigo .project li {background:color-mix(in srgb,var(--sky) 55%,var(--surface));border:1px solid var(--line);color:var(--blue);font-size:13px;padding:4px 11px;border-radius:5px}
+#jiaxin-indigo .project li {background:var(--soft);border:1px solid var(--line);color:var(--accent);font-size:13px;padding:4px 11px;border-radius:5px}
 #jiaxin-indigo .project :is(.jump,details) {margin:0 0 0 auto}
 #jiaxin-indigo .project :is(.jump,summary) {border:1px solid var(--line);border-radius:10px;background:transparent;padding:10px 15px;color:var(--blue);font-size:14px}
 #jiaxin-indigo .project :is(.jump,summary):hover {background:var(--soft);color:var(--accent)}
