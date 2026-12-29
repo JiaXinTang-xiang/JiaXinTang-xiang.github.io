@@ -3,97 +3,41 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="嘉心糖的个人主页，记录机器人视觉、嵌入式开发、项目和日常。">
-  <title>嘉心糖 · 个人主页</title>
+  <meta name="description" content="jiaxintang的个人主页，记录机器人视觉、嵌入式开发、项目和日常。">
+  <title>jiaxintang · 个人主页</title>
   <link rel="icon" href="assets/avatar.webp" type="image/webp">
-  <link rel="stylesheet" href="styles.css?v=6">
-  <script src="theme.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=7">
+  <script src="theme.js?v=7" defer></script>
 </head>
 <body>
-<div id="jiaxin-indigo" lang="zh-CN" aria-label="嘉心糖的个人主页">
+<div id="jiaxin-indigo" class="landing" lang="zh-CN" aria-label="jiaxintang的个人主页">
   <header class="top">
     <div class="bar">
-      <a href="#jiaxin-home" class="brand"><img src="assets/avatar.webp" width="36" height="36" alt="">嘉心糖</a>
+      <a href="index.html" class="brand"><img src="assets/avatar.webp" width="36" height="36" alt="">jiaxintang</a>
       <nav aria-label="主导航">
-        <a href="#jiaxin-projects">项目</a>
-        <a href="#jiaxin-articles">文章</a>
-        <a href="#jiaxin-timeline">时间线</a>
-        <a href="#jiaxin-stack">技术栈</a>
+        <a href="index.html" aria-current="page">主页</a>
+        <a href="projects.html#jiaxin-projects">项目</a>
+        <a href="projects.html#jiaxin-articles">文章</a>
+        <a href="projects.html#jiaxin-timeline">时间线</a>
+        <a href="projects.html#jiaxin-stack">技术栈</a>
       </nav>
       <button class="mode" type="button" aria-label="深色模式" aria-pressed="false"><span aria-hidden="true"></span></button>
     </div>
   </header>
-  <main>
-    <section id="jiaxin-home" class="hero" aria-labelledby="jiaxin-name">
-      <img class="avatar" width="384" height="384" src="assets/avatar.webp" alt="嘉心糖的头像">
-      <h1 id="jiaxin-name">你好，我是<span>嘉心糖</span></h1>
-      <div class="intro">
-        <p>我在桂林航天工业学院读电子信息工程。</p>
-        <p>喜欢折腾机器人，做视觉识别，也写嵌入式程序。</p>
-        <p>这里记着我的比赛、作品和日常。</p>
-      </div>
+  <main id="jiaxin-home" class="hero">
+    <div class="welcome">
+      <h1 lang="en">Hi, I'm <span>jiaxintang</span> <span class="heart" aria-hidden="true">♥</span></h1>
+      <p>你好呀，陌生人~</p>
       <div class="social" aria-label="联系我">
-        <a href="mailto:2174064279@qq.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 6-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 6"/></svg>邮箱</a>
-        <a href="https://space.bilibili.com/1726810274" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 8 5 3-5 3V8ZM7 22h10"/><rect width="20" height="14" x="2" y="4" rx="2"/></svg>bilibili</a>
-        <a href="https://github.com/JiaXinTang-xiang" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v12M18 9a6 6 0 0 1-6 6H6"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/></svg>GitHub</a>
-        <a aria-label="X (Twitter) · @Jiaxintangx" href="https://x.com/Jiaxintangx" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">𝕏</span>X (Twitter)</a>
+        <a aria-label="邮箱" title="邮箱" href="mailto:2174064279@qq.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 6-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 6"/></svg></a>
+        <a aria-label="bilibili" title="bilibili" href="https://space.bilibili.com/1726810274" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 8 5 3-5 3V8ZM7 22h10"/><rect width="20" height="14" x="2" y="4" rx="2"/></svg></a>
+        <a aria-label="GitHub" title="GitHub" href="https://github.com/JiaXinTang-xiang" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v12M18 9a6 6 0 0 1-6 6H6"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/></svg></a>
+        <a title="X (Twitter)" aria-label="X (Twitter) · @Jiaxintangx" href="https://x.com/Jiaxintangx" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">𝕏</span></a>
         <a class="blog" href="https://jiaxin404.top/" target="_blank" rel="noopener noreferrer">访问我的博客<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
       </div>
-    </section>
-    <div class="body">
-      <section id="jiaxin-projects" aria-labelledby="jiaxin-project-title">
-        <div class="section-head"><h2 id="jiaxin-project-title">我的项目</h2><a class="jump" href="https://github.com/JiaXinTang-xiang?tab=repositories" target="_blank" rel="noopener noreferrer">查看全部仓库<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div>
-        <div class="project-list">
-          <article class="project">
-            <img class="cover" loading="lazy" decoding="async" src="assets/drone.webp" alt="四旋翼无人机示意图">
-            <div class="copy">
-            <h3>陆空协同无人机系统</h3>
-            <p>我负责无人机的视觉识别和上位机开发。为了让无人机和地面小车协同工作，我把 YOLO 模型部署到 MaixCAM2，编写 ROS 2 节点接收飞控姿态数据，再和队友一起完成整机联调。</p>
-            <ul class="tags" aria-label="项目技术"><li>MaixCAM2</li><li>YOLO</li><li>ROS 2</li></ul>
-            <a class="jump" aria-label="视觉模块代码仓库" href="https://github.com/JiaXinTang-xiang/D_model_maix" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v12M18 9a6 6 0 0 1-6 6H6"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/></svg>代码仓库</a>
-            </div></article>
-          <article class="project">
-            <img class="cover" loading="lazy" decoding="async" src="assets/robot.webp" alt="搭载深度相机和雷达的机器人示意图">
-            <div class="copy">
-            <h3>ROBOCON · 武林探秘</h3>
-            <p>我参与了 R1 机器人的视觉与电控开发。先用激光雷达绘制赛场地图，再用 Orbbec 深度相机识别目标、估算距离，最后和队友一起调试上位机与电机控制程序。</p>
-            <ul class="tags" aria-label="项目技术"><li>SLAM</li><li>Orbbec</li><li>OpenVINO</li></ul>
-            <a class="jump" aria-label="测距模块代码仓库" href="https://github.com/JiaXinTang-xiang/orbbec_n150" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v12M18 9a6 6 0 0 1-6 6H6"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/></svg>代码仓库</a>
-            </div></article>
-          <article class="project">
-            <div class="copy">
-            <h3>会跟着目标转的云台</h3>
-            <p>在电赛 E 题中，我用 STM32 读取 K230 发来的位置偏差，控制云台转动，让镜头跟着目标走。</p>
-            <ul class="tags" aria-label="项目技术"><li>STM32</li><li>K230</li><li>PID</li></ul>
-            <details><summary>项目细节</summary><p>我负责云台软件架构、相机与主控的通信协议，以及双轴闭环控制。</p></details>
-            </div></article>
-        </div>
-      </section>
-      <section id="jiaxin-articles" aria-labelledby="jiaxin-article-title">
-        <div class="section-head"><h2 id="jiaxin-article-title">我的文章</h2><a class="jump" href="https://jiaxin404.top/archives" target="_blank" rel="noopener noreferrer">全部文章<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div>
-        <div class="article-list">
-          <a class="article" href="https://jiaxin404.top/monthly/26_10" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="assets/october.webp" alt=""><div><time datetime="2026-11-15">2026.11.15</time><h3>月记·26-10</h3><p>十月的学习与生活。</p></div><span class="out" aria-hidden="true">读原文 ↗</span></a>
-          <a class="article" href="https://jiaxin404.top/tech/vision/x-anylabeling-install" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="assets/labeling.webp" alt=""><div><time datetime="2026-11-14">2026.11.14</time><h3>X-AnyLabeling 自动标注配置</h3><p>给视觉数据集配置自动标注工具。</p></div><span class="out" aria-hidden="true">读原文 ↗</span></a>
-          <a class="article" href="https://jiaxin404.top/tech/tools/my-umami" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="assets/umami.webp" alt=""><div><time datetime="2026-10-28">2026.10.28</time><h3>使用 Umami 网站统计</h3><p>给个人网站接入访问统计。</p></div><span class="out" aria-hidden="true">读原文 ↗</span></a>
-        </div>
-      </section>
-      <section id="jiaxin-timeline" aria-labelledby="jiaxin-timeline-title">
-        <div class="section-head"><h2 id="jiaxin-timeline-title">时间线</h2></div>
-        <ol class="timeline">
-          <li><time datetime="2026-08">2026.08</time><h3>全国大学生机器人大赛与电子设计竞赛</h3><p>ROBOCON 和仿生足式机器人障碍赛各获国家级三等奖，电子设计竞赛获省级二等奖。</p></li>
-          <li><time datetime="2025-08">2025.08</time><h3>全国大学生电子设计竞赛</h3><p>完成双轴云台控制与视觉端通信，获省级二等奖。</p></li>
-          <li><time datetime="2024-09">2024.09</time><h3>桂林航天工业学院</h3><p>开始电子信息工程专业本科学习。</p></li>
-        </ol>
-      </section>
-      <section id="jiaxin-stack" aria-labelledby="jiaxin-stack-title">
-        <div class="section-head"><h2 id="jiaxin-stack-title">技术栈</h2></div>
-        <div class="stack">
-          <div class="skill-group"><h3>机器视觉</h3><ul class="tags"><li>Python</li><li>YOLO</li><li>OpenVINO</li><li>AprilTag</li></ul></div>
-          <div class="skill-group"><h3>机器人</h3><ul class="tags"><li>ROS 2</li><li>Linux</li><li>SLAM</li><li>深度相机</li></ul></div>
-          <div class="skill-group"><h3>嵌入式</h3><ul class="tags"><li>C / C++</li><li>STM32</li><li>UART</li><li>CAN</li><li>PID</li></ul></div>
-        </div>
-      </section>
-      <footer>© 嘉心糖 · Jaxon</footer>
+    </div>
+    <div class="portrait">
+      <img class="avatar" src="assets/avatar.webp" width="384" height="384" alt="jiaxintang 的头像">
     </div>
   </main>
 </div>
