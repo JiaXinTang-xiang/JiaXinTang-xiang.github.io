@@ -118,7 +118,7 @@ body {margin:0}
   #jiaxin-indigo time {grid-column:1}
   #jiaxin-indigo .article .out {grid-row:2;grid-column:2}
 }
-#jiaxin-indigo .top {position:sticky;top:0;z-index:4;background:color-mix(in srgb,var(--surface) 53%,transparent);backdrop-filter:blur(20px);border:0;box-shadow:0 3px 22px #27336609}
+#jiaxin-indigo .top {position:sticky;top:0;z-index:4;background:color-mix(in srgb,var(--surface) 94%,transparent);border:0;box-shadow:0 2px 12px #2733660d}
 #jiaxin-indigo section {scroll-margin-top:72px}
 #jiaxin-indigo .brand img {width:36px;height:36px;border-radius:50%;box-shadow:0 0 0 2px var(--surface)}
 #jiaxin-indigo .brand {font-size:17px}
@@ -136,8 +136,11 @@ body {margin:0}
 #jiaxin-indigo .body section {border:0;padding-block:36px}
 #jiaxin-indigo .section-head {margin-bottom:16px}
 #jiaxin-indigo .project-list {gap:20px;align-items:start}
-#jiaxin-indigo :is(.article,.project,.stack article,.social a) {background:color-mix(in srgb,var(--surface) 90%,transparent);border:1px solid var(--line);backdrop-filter:blur(14px);box-shadow:0 12px 32px #1835550c;transition:transform .22s}
-#jiaxin-indigo :is(.article,.project,.social a):hover {transform:translateY(-4px)}
+#jiaxin-indigo :is(.article,.project,.stack article,.social a) {background:color-mix(in srgb,var(--surface) 90%,transparent);border:1px solid var(--line);box-shadow:0 6px 18px #1835550c}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  #jiaxin-indigo :is(.article,.social a) {transition:transform .22s}
+  #jiaxin-indigo :is(.article,.social a):hover {transform:translateY(-4px)}
+}
 #jiaxin-indigo .social a {border-radius:15px;padding-inline:16px}
 #jiaxin-indigo :is(.article,.project) {padding:0;border-radius:var(--round,26px);overflow:hidden;position:relative}
 #jiaxin-indigo .project {display:block}
@@ -191,8 +194,11 @@ body {margin:0}
 @media(prefers-reduced-motion:reduce){#jiaxin-indigo * {transition:none!important}}
 #jiaxin-indigo {position:relative;isolation:isolate;min-height:100dvh}
 #jiaxin-indigo {background:var(--page)}
-#jiaxin-indigo .scene {position:fixed;inset:0;z-index:-1;pointer-events:none;background:center center/cover no-repeat url('assets/misty-mountains.webp');opacity:.86}
-#jiaxin-indigo .scene:after {content:"";position:absolute;inset:0;backdrop-filter:blur(5px);background:radial-gradient(ellipse 60% 50% at center,color-mix(in srgb,var(--page) 64%,transparent),transparent) center/cover}
+#jiaxin-indigo .scene {
+  position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(ellipse 56% 51% at 50% 45%,color-mix(in srgb,var(--page) 78%,transparent),transparent),center/cover no-repeat url('assets/misty-mountains-soft.webp');
+  opacity:.86;
+}
 #jiaxin-indigo[data-dark] .scene {opacity:.26}
 #jiaxin-indigo .project-list {align-items:stretch}
 #jiaxin-indigo .project:last-child {grid-column:1/-1}
@@ -214,7 +220,6 @@ body {margin:0}
 #jiaxin-indigo .social .blog {background:linear-gradient(115deg,#276797,#5758ae);color:white;border:0;padding-inline:19px}
 #jiaxin-indigo .project-list {grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 #jiaxin-indigo .project {border-radius:20px;background:color-mix(in srgb,var(--surface) 91%,transparent)}
-#jiaxin-indigo .project:hover {transform:none}
 #jiaxin-indigo .project .copy {display:flex;flex-wrap:wrap;align-items:center;gap:11px;padding:clamp(16px,2.5cqw,26px)}
 #jiaxin-indigo .project h3 {width:100%;font-size:clamp(18px,2.2cqw,22px)}
 #jiaxin-indigo .project p {width:100%;font-size:15px;line-height:1.85;margin:0 0 6px;min-height:0}
@@ -230,10 +235,8 @@ body {margin:0}
  #jiaxin-indigo .social {display:grid;grid-template-columns:1fr 1fr;max-width:300px;margin-inline:auto}
  #jiaxin-indigo .social .blog {grid-column:1/-1}
  #jiaxin-indigo .hero {padding-block:34px 14px}
- #jiaxin-indigo .scene:after {background:color-mix(in srgb,var(--page) 35%,transparent)}
  #jiaxin-indigo .project li {font-size:12px;padding:4px 7px}
 }
-#jiaxin-indigo .scene:after {background:radial-gradient(ellipse 56% 51% at 50% 45%,color-mix(in srgb,var(--page) 78%,transparent),transparent)}
 #jiaxin-indigo .section-head h2 {text-shadow:0 0 12px var(--page)}
 #jiaxin-indigo .project-list .project:has(.cover) .copy {align-content:normal;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto 1fr auto}
 #jiaxin-indigo .project .copy :is(h3,p) {grid-column:1/-1;align-self:start}
